@@ -7,7 +7,7 @@ const path = require("path");
 
 // Routes imports
 // const bannerRoutes = require("./routes/bannerRoutes");
-// const authenticationRoutes = require("./routes/authenticationRoutes");
+const authenticationRoutes = require("./routes/authenticationRoutes");
 // const categoryRoutes = require("./routes/categoryRoutes");
 // const productRoutes = require("./routes/productRoutes");
 // const cartRoutes = require("./routes/cartRoutes");
@@ -29,7 +29,7 @@ app.use(
 );
 
 // Routes
-// app.use("/api/authentication", authenticationRoutes);
+app.use("/api/authentication", authenticationRoutes);
 // app.use("/api/category", categoryRoutes);
 // app.use("/api/product", productRoutes);
 // app.use("/api/order", orderRoutes);
