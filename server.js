@@ -10,7 +10,7 @@ const bannerRoutes = require("./routes/bannerRoutes");
 const authenticationRoutes = require("./routes/authenticationRoutes");
 const categoryRoutes = require("./routes/categoryRoutes");
 const productRoutes = require("./routes/productRoutes");
-// const cartRoutes = require("./routes/cartRoutes");
+const cartRoutes = require("./routes/cartRoutes");
 // const orderRoutes = require("./routes/orderRoutes");
 // const contactController = require("./routes/messageRoute");
 
@@ -33,7 +33,7 @@ app.use("/api/authentication", authenticationRoutes);
 app.use("/api/category", categoryRoutes);
 app.use("/api/product", productRoutes);
 // app.use("/api/order", orderRoutes);
-// app.use("/api/cart", cartRoutes);
+app.use("/api/cart", cartRoutes);
 // app.use("/api/contact", contactController);
 app.use("/api/banner", bannerRoutes);
 // Database connection
