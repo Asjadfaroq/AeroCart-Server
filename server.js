@@ -6,7 +6,7 @@ const dbconnection = require("./database");
 const path = require("path");
 
 // Routes imports
-// const bannerRoutes = require("./routes/bannerRoutes");
+const bannerRoutes = require("./routes/bannerRoutes");
 const authenticationRoutes = require("./routes/authenticationRoutes");
 // const categoryRoutes = require("./routes/categoryRoutes");
 // const productRoutes = require("./routes/productRoutes");
@@ -35,7 +35,7 @@ app.use("/api/authentication", authenticationRoutes);
 // app.use("/api/order", orderRoutes);
 // app.use("/api/cart", cartRoutes);
 // app.use("/api/contact", contactController);
-// app.use("/api/banner", bannerRoutes);
+app.use("/api/banner", bannerRoutes);
 // Database connection
 dbconnection();
 
